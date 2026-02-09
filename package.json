@@ -1,0 +1,12 @@
+{
+  "name": "copilotboost-cli",
+  "version": "1.0.0",
+  "description": "AI-powered developer CLI built using GitHub Copilot CLI",
+  "bin": {
+    "cb": "./bin/cb.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.0.0"
+  }
+}
